@@ -16,6 +16,18 @@
 * 参考資料
  * [Wikipedia:地図サイト一覧](https://ja.wikipedia.org/wiki/Wikipedia:%E5%9C%B0%E5%9B%B3%E3%82%B5%E3%82%A4%E3%83%88%E4%B8%80%E8%A6%A7)
 
+## Yahoo!地図
+* 文法
+ * `http://map.yahoo.co.jp/pl?type=scroll&lat=緯度&lon=経度&z=縮尺&mode=地図種類&p=検索ボックス内部テキスト&pointer=off&datum=測地系`
+* 例
+ * http://map.yahoo.co.jp/pl?type=scroll&lat=35.658619279712&lon=139.74553000746&z=18&mode=map&p=東京タワー&pointer=off&datum=wgs
+* パラメータ
+ * 緯度,経度 - datumパラメータで測地系を指定、10進表記
+ * 地図種類 - map:普通の地図 aero:航空写真 b1:地下 hybrid:地名入り航空写真 topographic:地形図
+ * 検索ボックス内部テキスト - 文字コード要調査
+* 参考資料
+ * [Wikipedia:地図サイト一覧](https://ja.wikipedia.org/wiki/Wikipedia:%E5%9C%B0%E5%9B%B3%E3%82%B5%E3%82%A4%E3%83%88%E4%B8%80%E8%A6%A7)
+
 ## NAVITIME index.jsp
 * 文法
  * `http://www.navitime.co.jp/map/index.jsp?datum=1&unit=0&lon=%2b経度&lat=%2b緯度&nam=名称&tel=電話番号&note=コメント&address=住所&name=名称`
